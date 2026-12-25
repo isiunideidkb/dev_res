@@ -1,0 +1,5 @@
+https://www.lispworks.com/documentation/HyperSpec/Front/
+http://www.ai.mit.edu/projects/iiip/doc/CommonLISP/HyperSpec/FrontMatter/
+
+alternative:
+https://lisp-docs.github.io/
